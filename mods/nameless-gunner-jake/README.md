@@ -4,17 +4,20 @@ Gives Nameless Gunner Jake's 7★ form (unit 100012007) a new kit. It's made for
 
 ## Install
 
+The mod installs through the game's own data updater, the same `updates` folder the beta's "HOW TO INSTALL" guide uses. It works with a file manager on the phone or over USB.
+
 1. In the game, use **Save management > Export save** and keep the file somewhere safe.
 2. Fully close the Exvius beta.
-3. Connect the phone to a PC with a USB cable and allow **File transfer**.
-4. On the PC, open `Internal storage > Android > data > com.exvius.vision.elvlin > files > exvius > data`. You should see the folders `native` and `static` there.
-5. **Back up first:** copy the `native` and `static` folders somewhere on the PC.
-6. Unzip `nameless-gunner-jake-rework-r34.zip`. Copy the `native` and `static` folders from inside `exvius/data` onto the phone's `exvius/data` folder. Let them merge, and replace files when asked.
-7. Open the game and look at Nameless Gunner Jake's abilities and limit burst.
+3. Unzip `jake-mod-install.zip`. It contains `latest.json` and one `data_….zip` file. Don't rename or unzip the `data_….zip` file.
+4. Copy both files into `Internal storage > Android > data > com.exvius.vision.elvlin > files > updates`.
+5. Open the game. It reads the new `latest.json`, checks the pack and installs it like a normal data update.
+6. Look at Nameless Gunner Jake's abilities and limit burst.
 
-**To undo:** copy your backed-up `native` and `static` folders back.
+**To undo:** do the same with `jake-mod-undo.zip`. It installs the original r34 versions of the same files.
 
-**After an official game data update:** the update can replace these files and undo the mod. Re-apply it only if the zip is rebuilt for the new data revision. Copying it over newer data would undo other fixes.
+**After an official game data update:** the official update can replace these files and undo the mod. Only re-apply it if it's rebuilt for the new data. The mod raises the local data revision to 35, so if Elvlin later ships data revision 35 itself, the game may skip it. If that happens, use the official `update/latest.json` method from the beta's guide once Elvlin is past revision 36.
+
+The game's data tables live in the app's private storage, so they can't be copied in directly. The data pack route is the only way in without root.
 
 ## The kit as built
 
